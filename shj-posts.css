@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css?family=Syncopate:400,700');
+.shj-posts > br,
+.shj-posts :is(.shj-marco,.shj-cabecera,.shj-icono,.shj-titulo,.shj-pie,.shj-dato,.shj-personas,.shj-lista,.shj-lista > div,.shj-etiqueta) > br {
+  display: none !important;
+}
+.shj-posts, .shj-posts div { box-sizing: border-box; white-space: normal; }
+.shj-posts {
+  --shj-linea: 1px solid color-mix(in srgb,var(--grupo-color) 20%,transparent);
+  width: 600px;
+  max-width: 100%;
+  margin: 30px auto;
+  padding: 12px;
+  color: var(--textobase);
+  background: color-mix(in srgb,var(--textobase) 4%,transparent);
+  border: 1px solid color-mix(in srgb,var(--textobase) 12%,transparent);
+  overflow-wrap: anywhere;
+}
+.shj-posts .shj-marco {
+  border: 2px solid color-mix(in srgb,var(--grupo-color) 30%,transparent);
+}
+.shj-posts .shj-cabecera {
+  padding: 45px 35px 0;
+  text-align: center;
+  background: linear-gradient(color-mix(in srgb,var(--grupo-color) 10%,transparent),transparent);
+}
+.shj-posts .shj-cabecera::after {
+  content: "";
+  display: block;
+  margin: 35px 5px 0;
+  height: 1px;
+  background: linear-gradient(90deg,transparent,color-mix(in srgb,var(--grupo-color) 55%,transparent),transparent);
+}
+.shj-posts .shj-icono {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-bottom: 25px;
+  font-size: 24px;
+  line-height: 30px;
+  color: var(--grupo-color);
+}
+.shj-posts .shj-icono::before, .shj-posts .shj-icono::after {
+  content: "";
+  width: 75px;
+  height: 1px;
+  background: linear-gradient(90deg,transparent,var(--grupo-color));
+}
+.shj-posts .shj-icono::after { transform: rotate(180deg); }
+.shj-posts .shj-titulo, .shj-posts .shj-etiqueta {
+  font: 700 21px/1.5 'Syncopate',sans-serif !important;
+  color: var(--grupo-color);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+.shj-posts .shj-rol {
+  padding: 35px 45px 45px;
+  font: 11px/21px Verdana,sans-serif !important;
+  text-align: justify;
+  color: var(--textobase);
+}
+.shj-posts .shj-pie {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  margin: 0 30px 30px;
+  text-align: center;
+  background: color-mix(in srgb,var(--grupo-color) 5%,transparent);
+  border: var(--shj-linea);
+  font: 10px/17px Verdana,sans-serif;
+}
+.shj-posts .shj-dato { padding: 20px 12px; }
+.shj-posts .shj-dato:first-of-type { border-right: var(--shj-linea); }
+.shj-posts .shj-etiqueta {
+  font-size: 10px !important;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+.shj-posts .shj-personas {
+  grid-column: 1 / -1;
+  padding: 22px 18px 25px;
+  border-top: var(--shj-linea);
+}
+.shj-posts .shj-lista {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+.shj-posts .shj-lista > div {
+  max-width: 100%;
+  min-width: 0;
+  padding: 6px 12px;
+  border-radius: 3px;
+  background: color-mix(in srgb,var(--grupo-color) 10%,transparent);
+  border: 1px solid color-mix(in srgb,var(--grupo-color) 22%,transparent);
+}
+.shj-posts .shj-lista a { white-space: normal !important; overflow-wrap: anywhere; }
+.shj-posts .shj-marco::after {
+  content: "";
+  display: block;
+  width: 65px;
+  height: 4px;
+  margin: auto;
+  background: var(--grupo-color);
+}
