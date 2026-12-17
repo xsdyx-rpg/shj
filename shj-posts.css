@@ -73,7 +73,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 14px 12px;
+  padding: 8px 12px;
 }
 
 .shj-posts .shj-dato .shj-etiqueta {
@@ -87,11 +87,11 @@
 }
 .shj-posts .shj-personas {
   grid-column: 1 / -1;
-  padding: 22px 18px 25px;
+  padding: 12px 18px;
   border-top: var(--shj-linea);
 }
 .shj-posts .shj-lista {
-  margin-top: 16px;
+  margin-top: 10px;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -100,7 +100,7 @@
 .shj-posts .shj-lista > div {
   max-width: 100%;
   min-width: 0;
-  padding: 6px 12px;
+  padding: 4px 12px;
   border-radius: 3px;
   background: color-mix(in srgb,var(--grupo-color) 10%,transparent);
   border: 1px solid color-mix(in srgb,var(--grupo-color) 22%,transparent);
