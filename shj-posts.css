@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css?family=Syncopate:400,700');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css');
 .shj-posts > br,
 .shj-posts :is(.shj-marco,.shj-cabecera,.shj-icono,.shj-titulo,.shj-pie,.shj-dato,.shj-personas,.shj-lista,.shj-lista > div,.shj-etiqueta) > br {
   display: none !important;
