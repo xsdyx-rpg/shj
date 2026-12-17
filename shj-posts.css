@@ -69,7 +69,16 @@
   border: var(--shj-linea);
   font: 10px/17px Verdana,sans-serif;
 }
-.shj-posts .shj-dato { padding: 10px 12px; }
+.shj-posts .shj-dato {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 12px;
+}
+
+.shj-posts .shj-dato .shj-etiqueta {
+  margin: 0;
+}
 .shj-posts .shj-dato:first-of-type { border-right: var(--shj-linea); }
 .shj-posts .shj-etiqueta {
   font-size: 10px !important;
