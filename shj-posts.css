@@ -37,7 +37,7 @@
   justify-content: center;
   gap: 18px;
   margin-bottom: 25px;
-  font-size: 24px;
+  font-size: 15px;
   line-height: 30px;
   color: var(--grupo-color);
 }
@@ -56,7 +56,7 @@
 }
 .shj-posts .shj-rol {
   padding: 35px 45px 45px;
-  font: 11px/21px Verdana,sans-serif !important;
+  font: 12px/21px Verdana,sans-serif !important;
   text-align: justify;
   color: var(--textobase);
 }
@@ -69,7 +69,7 @@
   border: var(--shj-linea);
   font: 10px/17px Verdana,sans-serif;
 }
-.shj-posts .shj-dato { padding: 20px 12px; }
+.shj-posts .shj-dato { padding: 10px 12px; }
 .shj-posts .shj-dato:first-of-type { border-right: var(--shj-linea); }
 .shj-posts .shj-etiqueta {
   font-size: 10px !important;
