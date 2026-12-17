@@ -91,11 +91,12 @@
   border-top: var(--shj-linea);
 }
 .shj-posts .shj-lista {
-  margin-top: 10px;
+  margin: 0;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 8px;
+  align-items: center;
+  gap: 6px;
 }
 .shj-posts .shj-lista > div {
   max-width: 100%;
