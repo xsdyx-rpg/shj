@@ -24,7 +24,7 @@
 .shj-firma::after {
   content: "";
   position: absolute;
-  width: 45px;
+  width: 90px;
   height: 30px;
   border: solid var(--shj-acento);
   pointer-events: none;
