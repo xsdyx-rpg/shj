@@ -1,39 +1,4 @@
-@import url('https://fonts.googleapis.com/css?family=Syncopate:700');
-
-.shj-firma {
-  --shj-acento: var(--grupo-color, #6895a7);
-  --shj-base: var(--textobase, #888);
-  --shj-borde: color-mix(in srgb,var(--shj-acento) 60%,transparent);
-  display: block;
-  position: relative;
-  box-sizing: border-box;
-  width: 318px;
-  max-width: 100%;
-  margin: 16px auto;
-  padding: 8px;
-  background: color-mix(in srgb,var(--shj-base) 5%,transparent);
-  border: 1px solid var(--shj-borde);
-  outline-offset: 4px;
-  outline-color: var(--shj-acento);
-}
-.shj-firma br { display: none !important; }
-.shj-firma::before, .shj-firma::after {
-  content: "";
-  position: absolute;
-  width: 32px;
-  height: 22px;
-  border: solid var(--shj-acento);
-  pointer-events: none;
-}
-.shj-firma::before { top:-1px; left:-1px; border-width:2px 0 0 2px; }
-.shj-firma::after { bottom:-1px; right:-1px; border-width:0 2px 2px 0; }
-.shj-firma .shj-foto {
-  display:block;
-  position:relative;
-  isolation:isolate;
-  overflow:hidden;
-  aspect-ratio:10/7;
-overflow-wrap:anywhere;
+  overflow-wrap:anywhere;
   background:linear-gradient(transparent,rgba(8,12,17,.76) 40%,rgba(8,12,17,.94));
   opacity:0;
   transform:translateY(7px);
@@ -62,8 +27,8 @@ overflow-wrap:anywhere;
   letter-spacing:.15px;
   text-wrap:balance;
 }
-.shj-firma:is(:hover,:focus-within,:active) .shj-foto::before { filter:none; }
+.shj-firma:is(:hover,:focus-within,:active) .shj-foto img.shj-imagen { filter:none; }
 .shj-firma:is(:hover,:focus-within,:active) .shj-texto { opacity:1; transform:none; }
 @media (prefers-reduced-motion:reduce) {
-  .shj-firma .shj-texto,.shj-firma .shj-foto::before { transition:none; }
+  .shj-firma .shj-texto,.shj-firma .shj-foto img.shj-imagen { transition:none; }
 }
