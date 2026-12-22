@@ -3,15 +3,15 @@
 .shj-firma {
   --shj-acento: var(--grupo-color, #6895a7);
   --shj-base: var(--textobase, #888);
-  --shj-borde: color-mix(in srgb,var(--shj-acento) 60%,transparent);
+  --shj-borde: color-mix(in srgb,var(--shj-acento) 40%,transparent);
 
   display: block;
   position: relative;
   box-sizing: border-box;
-  width: 318px;
+  width: 312px;
   max-width: 100%;
   margin: 16px auto;
-  padding: 8px;
+  padding: 5px;
   background: color-mix(in srgb,var(--shj-base) 5%,transparent);
   border: 1px solid var(--shj-borde);
 }
@@ -24,8 +24,8 @@
 .shj-firma::after {
   content: "";
   position: absolute;
-  width: 32px;
-  height: 22px;
+  width: 45px;
+  height: 30px;
   border: solid var(--shj-acento);
   pointer-events: none;
 }
@@ -41,7 +41,6 @@
   right: -1px;
   border-width: 0 2px 2px 0;
 }
-
 .shj-firma .shj-foto {
   display: block;
   position: relative;
@@ -67,15 +66,6 @@
   object-position: center;
   filter: grayscale(100%);
   transition: filter .65s ease;
-}
-
-.shj-firma .shj-foto::after {
-  content: "";
-  position: absolute;
-  inset: 5px;
-  border: 1px solid rgba(255,255,255,.38);
-  pointer-events: none;
-  z-index: 3;
 }
 
 .shj-firma .shj-texto {
